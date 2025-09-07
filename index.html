@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Algorithm Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Algorithm Visualizer</h1>
+    <p>Select an algorithm to visualize:</p>
+    <select id="algorithm">
+      <option value="bubble">Bubble Sort</option>
+      <option value="selection">Selection Sort</option>
+      <option value="insertion">Insertion Sort</option>
+      <option value="linear">Linear Search</option>
+      <option value="binary">Binary Search</option>
+    </select>
+    <button onclick="startVisualization()">Visualize</button>
+    <div id="visualization"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
